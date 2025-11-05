@@ -1,5 +1,5 @@
 import React from "react";
-import Layout from "../components/layout";
+import Layout from "../componentes/layout";
 
 export default function Pagina1() {
     return(
